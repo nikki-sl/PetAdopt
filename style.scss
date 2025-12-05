@@ -1,0 +1,34 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    background-color: #1F2937;
+    height: 15vh; //colocar todas as alturas em vh para deixar relativa
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem; //colocar rem no lugar de px
+
+    .btnAdote{
+        background-color: #F97415;
+        color: #FFF;
+        width: 7%;
+        height: 6vh;
+
+        border-radius: 1vh;
+        border: none;
+
+        font-size: 1.25rem;
+        font-weight: 700;
+    }
+}
+// calculo do rem px/16 = quantidade que coloca
+#nomeDoPet {
+    color: #F97415;
+    font-weight: 700;
+    font-size: 3.75rem;
+}
