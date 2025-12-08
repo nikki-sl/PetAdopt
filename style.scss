@@ -1,34 +1,88 @@
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 header {
-    background-color: #1F2937;
-    height: 15vh; //colocar todas as alturas em vh para deixar relativa
+  background-color: #1f2937;
+  height: 15vh; //colocar todas as alturas em vh para deixar relativa
 
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 1rem; //colocar rem no lugar de px
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem; //colocar rem no lugar de px
 
-    .btnAdote{
-        background-color: #F97415;
-        color: #FFF;
-        width: 7%;
-        height: 6vh;
+  .btnAdote {
+   background-color: #f97415;
+    color: #ffffff;
+    //1ª Opção de mexer no tamanho do botão width/height:
+    // width: 8%;
+    // height: 5vh;
+    font-size: 1.25rem;
+    border-radius: 10px;
+    font-weight: 700;
+    border: none;
 
-        border-radius: 1vh;
-        border: none;
-
-        font-size: 1.25rem;
-        font-weight: 700;
-    }
+    //2ª Opção de mexer no tamanho do botão padding:
+    padding: 20px;
+  }
 }
 // calculo do rem px/16 = quantidade que coloca
+
+.banner {
+ //background-color: pink ;
+
+  height: 60vh;
+  padding: 1rem;
+}
+
+article {
+  border: solid 2px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-evenly;
+
+}
+
 #nomeDoPet {
-    color: #F97415;
-    font-weight: 700;
-    font-size: 3.75rem;
+
+  color: #f97415;
+  font-weight: 700;
+  font-size: 3.75rem;
+}
+
+//Galeria de imagens , imagens circulares
+
+.galeria {
+
+  display: flex;
+  justify-content: space-around;
+}
+
+.pet {
+
+  border: solid green;
+  width: 20%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+  text-align: center;
+
+  .descricao,
+  .nome {
+    display: none;
+
+  }
+
+}
+
+.imgPet {
+
+  width: 50%;
+  height: 20vh;
+  border-radius: 100%;
+
 }
